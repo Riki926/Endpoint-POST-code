@@ -1,0 +1,24 @@
+{
+  "name": "endpoint-post",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "1) Copiá `.env.example` a `.env` y ajustá `MONGODB_URI` si es necesario.\r 2) `npm install`\r 3) `npm run dev` (o `npm start`)",
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
